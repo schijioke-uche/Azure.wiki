@@ -66,7 +66,7 @@ In the **General settings** group:
 
    ![](https://github.com/schijioke-uche/sitecore8-deployment-on-Azure/blob/master/AzurePortal-WebApp-07.png)
   
-   > **Note:** For information on deploying Sitecore databases to Azure, see the section [How to deploy Sitecore databases to Azure SQL Database](how-to-deploy-sitecore-databases-to-azure-sql-database.md).
+   > **Note:** For information on deploying Sitecore databases to Azure, see the section [How to deploy Sitecore databases to Azure SQL Database](https://github.com/schijioke-uche/Azure/wiki/Deploy-Sitecore-databases-to-Azure-SQL-Database).
    
 #SITECORE-8.0 DATABASE REQUIREMENTS(BEST PRACTICE):
 
@@ -177,5 +177,4 @@ In the **General settings** group:
    ![](https://github.com/schijioke-uche/sitecore8-deployment-on-Azure/blob/master/AzurePortal-WebApp-12.png)
 
    > **Note:** For the basic information about the Publish Web Wizard, see the MSDN website: https://msdn.microsoft.com/en-us/library/dd465337(v=vs.110).aspx 
-
 
