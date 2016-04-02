@@ -60,7 +60,7 @@ The recommended approach to deploy Sitecore databases to the [Microsoft Azure SQ
 
 12. In the **Export Settings** step, fill in the **Container** field and then click the **Next >** button to go to the **Summary** step. 
 
-   ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-12.png)
+   ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-11.png)
 
 13. In the **Summary** step, click the **Finish** button to start creating a `*.bacpac` file. 
 
