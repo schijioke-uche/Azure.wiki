@@ -2,14 +2,6 @@ Welcome to my Developers wiki! by Solomon Jeffrey Chijioke-Uche(MSIT)
 
 ##Web Application & Software Engineering Conferences Attended:
 
-- Sitecore XP 7.5 Update-2:
-  + [Sitecore75.Core.bacpac](./media/ )
-  + [Sitecore75.Master.bacpac](./media/ )
-  + [Sitecore75.Web.bacpac](./media/)
-  + [Sitecore75.Reporting.bacpac](./media/)
-  + [Sitecore75.Session.bacpac](./media/ )
-
--International Courses:
 + [DrupalCon 2015:Barcelona,Spain](http:// ) 
 + [DrupalCon 2014:Austin, Texas](http:// ) 
 + [DrupalCon 2013(Denver, Colorado](http:// ) 
