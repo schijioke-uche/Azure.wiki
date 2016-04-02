@@ -28,7 +28,7 @@ If you and you team built a Sitecore solution in Visual Studio, it is possible t
 
 ##Instructions
 
-The recommended approach to deploy a Sitecore solution to Microsoft Azure using Visual Studio is as follows:
+The recommended approach to deploy a Sitecore8.0 solution to Microsoft Azure using Visual Studio is as follows:
 
 1. Log in to the **Microsoft Azure Portal** using the https://portal.azure.com URL.
   
