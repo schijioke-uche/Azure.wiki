@@ -1,4 +1,4 @@
-Welcome to my Developers wiki! by Solomon Jeffrey Chijioke-Uche(MSIT)
+Welcome to Developers wiki! by Solomon Jeffrey Chijioke-Uche(MSIT)
 
 ##Web Application & Software Engineering Conferences Attended:
 
@@ -14,3 +14,7 @@ Welcome to my Developers wiki! by Solomon Jeffrey Chijioke-Uche(MSIT)
 + [IEEE CS 2009:Munich, Germany](http:// ) 
 + [IEEE WiMob 2008:Avignon, France](http:// ) 
 
+
+-Education:
++[Master's Degree, Applied Science & Technology]
++[Bachelor's Degree, Computer Science]
