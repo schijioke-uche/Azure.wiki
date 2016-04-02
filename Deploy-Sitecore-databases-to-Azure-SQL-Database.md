@@ -15,7 +15,7 @@ The recommended approach to deploy Sitecore databases to the [Microsoft Azure SQ
 
 1. Log in to the **Microsoft Azure Portal** using the https://portal.azure.com URL.
 
-   ![](./media/how-to-deploy-sitecore-databases-to-azure-sql-database/AzurePortal-Storage-01.png)
+   ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-01)
 
 2. In the **Jumpbar**, click the **New** button, then select the **Data + Storage** section and click the **Storage** button. The **Storage account** blade appears.
 
