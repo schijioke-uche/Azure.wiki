@@ -1,1 +1,1 @@
-``Solomon Jeffrey Chijioke-Uche(MSIT) &copy; <?php echo date("Y") ?>
+Solomon Jeffrey Chijioke-Uche(MSIT) 
