@@ -4,9 +4,11 @@ Welcome to the sitecore8-deployment-on-Azure wiki!
  
  How to deploy Sitecore 8.0 solution to Microsoft Azure Web App using Visual Studio
 
-> **NOTE:** On Azure Web Apps, Sitecore does not support scaling out App Service Plan due to shared `WWWROOT` directory between instances. Sitecore application has certain types of data that requires persistence in the file system.
+Things you must know:
 
-After developing a Sitecore solution in Visual Studio, it is possible to manually publish this solution to the Microsoft Azure Cloud Platform. This article provides a list of techniques that can be used to deploy a Sitecore solution to Microsoft Azure using Microsoft Visual Studio.
+> **NOTE:** On Azure Web Apps, Sitecore does not support scaling out App Service Plan due to shared `WWWROOT` directory between instances. Sitecore application has certain types of data that requires persistence in the file system. PaaS is a recommended Azure service for Sitecore-8 if you MUST setup Continuous Integration & automatic Deployment build Definitions using Team Foundation Server or Visual Studio Team Services(Recommended). If you must use IaaS in Azure to deliver content management, Continuous Integration(CI) & automatic Deployment build Definitions may not be successful because PaaS Cloud Service deployment will create its own VMs and then deploy the code but IaaS Cloud Services VMs are already created by hand before code CI & automatic deployment. So if CI & Automatic deployment is important to you, use PaaS.   
+
+After developing a Sitecore solution in Visual Studio, it is possible to manually publish this solution to the Microsoft Azure Cloud Platform. This article provides a list of techniques that can be used to deploy a Sitecore solution to Microsoft Azure using Microsoft Visual Studio. VS-2013 or higher is recommended for Sitecore-8.0. Consistent use of VS version is recommended.
 
 > **Important:** It is highly recommended that you get acquainted with the [Compute Hosting Options Provided by Azure](http://azure.microsoft.com/en-us/documentation/articles/fundamentals-application-models/) and [Microsoft Azure Fundamentals](http://www.microsoftvirtualacademy.com/colleges/Azure-fundamentals) before following the instructions in this article.This step-by-step instruction of how to deploy sitecore-8.0 is for advanced developers with sitecore 7+ deployment experience in Azure.
 
