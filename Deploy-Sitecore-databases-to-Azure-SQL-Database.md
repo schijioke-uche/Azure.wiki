@@ -1,4 +1,4 @@
-##Deploy Sitecore databases to Azure SQL by Solomon Jeffrey Chijioke-Uche (MSIT)
+Deploy Sitecore databases to Azure SQL by Solomon Jeffrey Chijioke-Uche (MSIT)
 
 This article provides a list of techniques that can be used to deploy Sitecore databases to Microsoft Azure using Microsoft SQL Server Management Studio.
 
