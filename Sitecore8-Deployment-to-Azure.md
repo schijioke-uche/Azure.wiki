@@ -1,4 +1,4 @@
-Sitecore 8.0 deployment on Azure wiki by Solomon Jeffrey Chijioke-Uche(MSIT)
+Sitecore 8.0 deployment to Azure wiki by Solomon Jeffrey Chijioke-Uche(MSIT)
 
 
  
