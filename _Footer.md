@@ -1,1 +1,1 @@
-Solomon Jeffrey Chijioke-Uche(MSIT) &copy; <script>``document.write(new Date().getFullYear())</script>
+``Solomon Jeffrey Chijioke-Uche(MSIT) &copy; <?php echo date("Y") ?>
