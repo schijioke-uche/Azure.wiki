@@ -16,5 +16,5 @@ Welcome to Developers wiki! by Solomon Jeffrey Chijioke-Uche(MSIT)
 
 
 -Education:
-+[Master's Degree, Applied Science & Technology](./)
-+[Bachelor's Degree, Computer Science](./)
++ [Master's Degree, Applied Science & Technology](./)
++ [Bachelor's Degree, Computer Science](./)
