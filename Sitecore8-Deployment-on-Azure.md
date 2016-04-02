@@ -1,4 +1,4 @@
-Welcome to the sitecore8-deployment-on-Azure wiki!
+Welcome to the sitecore8-deployment-on-Azure wiki by Solomon Jeffrey Chijioke-Uche(MSIT)
 
 
  
