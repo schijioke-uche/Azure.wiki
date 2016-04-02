@@ -68,53 +68,53 @@ The recommended approach to deploy Sitecore databases to the [Microsoft Azure SQ
 
 14. In the **Results** step, click the **Close** button when the operation is complete. 
 
-   ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-14.png)
+   ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-14-A.png)
 
 16. Repeat steps 8-14 for each Sitecore database you want to export.
 
 17. In the **Microsoft Azure Portal**, in the **Jumpbar**, click the **New** button, then select the **Data + Storage** section and click the **SQL Database** button. The **SQL Database** blade appears. 
 
-   ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-15.png)
+   ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-14.png)
 
 18. In the **SQL Database** blade, click on the **Server** section. Then create a new server configuration. 
 
-  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-16.png)
+  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-15.png)
   
   > **Note:** Sitecore recommends using [Azure SQL Database server V12](http://azure.microsoft.com/en-us/documentation/articles/sql-database-v12-whats-new/) to get the better experience. You must use SQL Server Management Studio 2014 Service Pack 1 or higher, which brings support for Azure SQL Database V12. 
 
 19. In the **SQL Database** blade, fill in the **Name** field and configure the other section if needed, then click the **Create** button.
 
-  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-17.png)
+  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-16.png)
 
 20. In the **Startboard**, click on the **SQL Database** tile.
 
-  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-18.png)
+  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-17.png)
 
 21. In the **SQL Database** blade, click the **Delete** button in the top menu.
 
-  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-19.png)
+  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-18.png)
   
   > **Note:** The `Empty` SQL Database is created with a SQL Server instance. However, it is not needed. 
 
 22. In the **Jumpbar**, click the **Browser All** button and select the **SQL servers** from the list. The **SQL servers** blade appears.
 
-  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-20.png)
+  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-19.png)
 
 23. In the **SQL servers** blade, click on the SQL Server instance you created before. The **SQL Server** blade appears.
 
-  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-21.png)
+  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-20.png)
 
 24. In the **SQL Server** blade, click the **Import database** button in the top menu. The **Import Database** blade appears.
 
-  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-22.png)
+  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-21.png)
 
 25. In the **Import Database** blade, select the created storage account and container with `*.bacpac` file, then click the **OK** button.
 
-  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-23.png)
+  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-22.png)
 
 26. In the **Import Database** blade, configure the **Pricing Tier** section and fill in the **Database Name**, **Server Admin Login** and **Password** fields, then click the **Create** button.
 
-  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-24.png)
+  ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-23.png)
 
 27. Repeat steps 24-26 for each Sitecore database you want to import.
 
