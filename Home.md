@@ -1,4 +1,4 @@
-Welcome to Developers wiki! by Solomon Jeffrey Chijioke-Uche(MSIT)
+Welcome to Developers wiki! by Solomon Jeffrey Chijioke-Uche (MSIT)
 
 ##Web Application & Software Engineering Conferences Attended:
 
