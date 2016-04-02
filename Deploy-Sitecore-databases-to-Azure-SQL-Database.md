@@ -119,8 +119,8 @@ The recommended approach to deploy Sitecore databases to the [Microsoft Azure SQ
 27. Repeat steps 24-26 for each Sitecore database you want to import.
 
 ##Sitecore Databases by Version 
-
-Exported Sitecore databases as `*.bacpac` files:
+NB: It is not a good idea to customize Sitecore database name. Each sitecore version has its own database name pattern.
+Exported Sitecore databases as `*.bacpac` files will look like this:
 
 - Sitecore XP 8.0 Update-7:
   + [Sitecore80.Core.bacpac](./media/how-to-deploy-sitecore-databases-to-azure-sql-database/Sitecore80.Core.bacpac)
