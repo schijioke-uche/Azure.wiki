@@ -56,7 +56,7 @@ The recommended approach to deploy Sitecore databases to the [Microsoft Azure SQ
 
 11. In **Connect to Windows Azure Storage** dialog box, fill in the **Storage account** and **Access key** fields using the copied Storage account name and Primary access key from the **Microsoft Azure Portal**, then click the **Connect** button.
 
-   ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-11.png)
+   ![](https://github.com/schijioke-uche/Azure/blob/master/AzurePortal-SQLdb-10.png)
 
 12. In the **Export Settings** step, fill in the **Container** field and then click the **Next >** button to go to the **Summary** step. 
 
