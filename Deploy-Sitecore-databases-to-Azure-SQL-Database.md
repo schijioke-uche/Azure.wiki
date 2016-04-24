@@ -149,6 +149,6 @@ Exported Sitecore databases as `*.bacpac` files will look like this:
   + [Sitecore75.Reporting.bacpac](./media/how-to-deploy-sitecore-databases-to-azure-sql-database/Sitecore75.Reporting.bacpac)
   + [Sitecore75.Session.bacpac](./media/how-to-deploy-sitecore-databases-to-azure-sql-database/Sitecore75.Session.bacpac)
 
-**AUTOMATED DEPLOYMENT OF SQL DATABASE DACPAC FILES TO AZURE SQL SERVERS:**
+**AUTOMATED DEPLOYMENT OF SQL DACPAC FILES TO AZURE SQL SERVERS:**
 - Automated Deployment using Visual Studio Team Services (VSTS):
   - [Microsoft SQL DACPAC files auto deployment to Azure SQL Servers](https://msdn.microsoft.com/en-us/library/vs/alm/release/examples/azure/azure-web-apps-and-sql-db)
